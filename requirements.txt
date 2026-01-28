@@ -1,0 +1,7 @@
+ipykernel
+langchain-openai
+langchain-core
+langgraph
+pydantic
+python-dotenv
+jsonschema
